@@ -2,14 +2,14 @@
 
 物品、武功、门派、弟子与外观管理的 CE 表，附秘籍目录及离线查询页面。
 
-**[下载 Release 1.2.1](https://github.com/kristophor/LongYinLiZhiZhuan-CE/releases/tag/v1.2.1)** · [反馈问题](https://github.com/kristophor/LongYinLiZhiZhuan-CE/issues)
+**[下载 Release 1.2.2](https://github.com/kristophor/LongYinLiZhiZhuan-CE/releases/tag/v1.2.2)** · [反馈问题](https://github.com/kristophor/LongYinLiZhiZhuan-CE/issues)
 
-最新修复：[1.2.1 天赋添加问题说明](docs/FIX-NOTES-v1.2.1.md)。从旧表升级建议重启 CE，避免残留旧窗口。
+最新版本：[1.2.2 連續指點使用說明](docs/FIX-NOTES-v1.2.2.md)，保留 1.2.1 天賦修復。从旧表升级建议重启 CE，避免残留旧窗口。
 
 ## 开始使用
 
-1. 下载 Release 的 `LongYinLiZhiZhuan-release-v1.2.1.zip`，完整解压。
-2. 启动游戏、读入存档，在 Cheat Engine 中连接游戏进程并加载 `LongYinLiZhiZhuan-v1.2.1.CT`。
+1. 下载 Release 的 `LongYinLiZhiZhuan-release-v1.2.2.zip`，完整解压。
+2. 启动游戏、读入存档，在 Cheat Engine 中连接游戏进程并加载 `LongYinLiZhiZhuan-v1.2.2.CT`。
 3. 按需打开各管理入口。首次使用前保留一份游戏存档备份。
 4. 秘籍目录手动加载同目录 `LongYinLiZhiZhuan-books.json`；`book-ranges` 与 JSON 保持同级。
 5. `秘籍查询.html` 可直接在浏览器打开，无需连接游戏。
@@ -30,7 +30,8 @@
 
 | 版本 | 文件 | 状态 |
 |---|---|---|
-| Release 1.2.1 | `LongYinLiZhiZhuan-v1.2.1.CT` / 最新完整包 | 天赋添加修复，内部版本 44.83 |
+| Release 1.2.2 | `LongYinLiZhiZhuan-v1.2.2.CT` / 最新完整包 | 指點／傳授不限次數、連續指點自訂天數，內部版本 44.84 |
+| Release 1.2.1 | `LongYinLiZhiZhuan-v1.2.1.CT` / 歷史完整包 | 天赋添加修复，内部版本 44.83 |
 | Release 1.2 | `LongYinLiZhiZhuan-v1.2.CT` / 历史完整包 | 固定发布快照，运行脚本内部版本 44.8，自创编辑器 v6 |
 | 当前开发版 | `development/LongYinLiZhiZhuan-v44.CT` | 在 1.2 后增加门派指点/传授不限次数、疗伤不限次数、连续指点自定天数 |
 
@@ -46,6 +47,7 @@ Release 1.2 检查了 XML、记录 ID、Lua 语法、内嵌源码一致性、文
 
 ## 目录
 
+- `source/v1.2.2/`：含連續指點的正式版源碼。
 - `source/v1.2.1/`：天赋修复版源码快照。
 - `source/v1.2/`：发布版源码快照。
 - `source/development/`：当前开发版源码及从 CT 导出的入口脚本。
